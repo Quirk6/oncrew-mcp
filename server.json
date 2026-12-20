@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "ai.oncrew/oncrew-mcp",
+  "title": "OnCrew AI Receptionist MCP Server",
+  "description": "Remote Streamable HTTP MCP server for home-service contractors (HVAC, plumbing, electrical, roofing). Inspect live calls, generate Google LSA dispute packets, update business hours/routing/FAQs, and check live FSM & calendar availability.",
+  "version": "1.0.0",
+  "websiteUrl": "https://oncrew.ai/answering-service-integrations/mcp",
+  "repository": {
+    "url": "https://github.com/Quirk6/oncrew-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://oncrew.ai/api/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer API key (format: Bearer oc_live_...) generated at https://oncrew.ai/settings#api-mcp",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

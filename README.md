@@ -1,4 +1,6 @@
 # OnCrew AI Receptionist MCP Server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-quirk6-oncrew-mcp-70ccc061/badge.svg)](https://www.tensorblock.co/mcp/servers/github-quirk6-oncrew-mcp-70ccc061)
+
 
 Official remote [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) server for **[OnCrew](https://oncrew.ai)** — 24/7 AI receptionist, emergency triage, and call-answering platform built for US home-service contractors (HVAC, plumbing, electrical, roofing, restoration, garage door, and appliance repair).
 

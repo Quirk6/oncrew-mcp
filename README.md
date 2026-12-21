@@ -58,7 +58,7 @@ curl -s https://oncrew.ai/api/mcp | jq .
 
 ## Open Datasets & Related Resources
 
-- [99-Vendor Answering Service Pricing Index (CC-BY-4.0)](https://oncrew.ai/answering-service-pricing-index) ([JSON API](https://oncrew.ai/api/pricing-index.json))
+- [101-Vendor Answering Service Pricing Index (CC-BY-4.0)](https://oncrew.ai/answering-service-pricing-index) ([JSON API](https://oncrew.ai/api/pricing-index.json))
 - [US Contractor Phone Coverage Benchmark (7,749 websites)](https://github.com/Quirk6/contractor-phone-coverage-benchmark-2026)
 - [US Call Forwarding Codes Reference](https://github.com/Quirk6/us-call-forwarding-codes)
 
